@@ -1,0 +1,11 @@
+{
+  "rep_calls_beta": 0.3,
+  "samples_beta": 0.12,
+  "speaker_beta": 0.18,
+  "digital_beta": 0.24,
+  "dtc_beta": 0.16,
+  "rep_adstock": 0.55,
+  "digital_adstock": 0.45,
+  "hill_half_saturation": 3.0,
+  "generic_entry_month": 19
+}
